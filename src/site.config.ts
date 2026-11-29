@@ -129,6 +129,13 @@ export const site = {
       location: 'Cambridge, UK',
       note: '',
     },
+    {
+      years: '2024',
+      title: 'Session chair',
+      place: 'Super-Resolution in the North 2024',
+      location: 'Leeds, UK',
+      note: '',
+    },
   ],
 
   awards: [
