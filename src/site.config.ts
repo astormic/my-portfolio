@@ -102,19 +102,22 @@ export const site = {
     {
       years: '2026 - Present',
       title: 'Ambassador',
-      place: 'Physics of Life Network (PoLNET), UK',
+      place: 'Physics of Life Network (PoLNET)',
+      location: 'Remote, UK',
       note: '',
     },
     {
       years: '2028',
       title: 'Co-chair',
-      place: 'Gordon Research Seminar on Image Science, Grand Summit Hotel at Sunday River, Newry, Maine, USA',
+      place: 'Gordon Research Seminar on Image Science',
+      location: 'Newry, Maine, USA',
       note: '',
     },
     {
-      years: 'Oct 2025 - Present',
+      years: '2025 - Present',
       title: 'College Research Associate',
-      place: 'Wolfson College, University of Cambridge, Cambridge, UK',
+      place: 'Wolfson College, University of Cambridge',
+      location: 'Cambridge, UK',
       note: 'Mentoring PhD students at the college',
       // Also listed in the "Currently" panel beside the bio.
       currently: true,
@@ -122,7 +125,8 @@ export const site = {
     {
       years: '2025 - Present',
       title: 'Department Officer',
-      place: 'Postdocs of Cambridge Society, University of Cambridge, Cambridge, UK',
+      place: 'Postdocs of Cambridge Society, University of Cambridge',
+      location: 'Cambridge, UK',
       note: '',
     },
   ],
