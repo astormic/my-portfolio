@@ -100,13 +100,6 @@ export const site = {
   // Shown on the home page under "Service and leadership", newest first.
   service: [
     {
-      years: '2026 - Present',
-      title: 'Ambassador',
-      place: 'Physics of Life Network (PoLNET)',
-      location: 'Remote, UK',
-      note: '',
-    },
-    {
       years: '2028',
       title: 'Co-chair',
       place: 'Gordon Research Seminar on Image Science',
@@ -114,11 +107,18 @@ export const site = {
       note: '',
     },
     {
+      years: '2026 - Present',
+      title: 'Ambassador',
+      place: 'Physics of Life Network (PoLNET)',
+      location: 'Remote, UK',
+      note: '',
+    },
+    {
       years: '2025 - Present',
       title: 'College Research Associate',
       place: 'Wolfson College, University of Cambridge',
       location: 'Cambridge, UK',
-      note: 'Mentoring PhD students at the college',
+      note: '',
       // Also listed in the "Currently" panel beside the bio.
       currently: true,
     },
