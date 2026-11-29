@@ -108,7 +108,7 @@ export const site = {
     {
       years: '2028',
       title: 'Co-chair',
-      place: 'Gordon Research Seminar on Image Science',
+      place: 'Gordon Research Seminar on Image Science, Grand Summit Hotel at Sunday River, Newry, Maine, USA',
       note: '',
     },
     {
