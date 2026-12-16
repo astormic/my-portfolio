@@ -39,6 +39,7 @@ const years = [...new Set(publications.map((paper) => paper.year))].map((y) => (
 const me = 'Rahmani, A.';
 
 const sharedFirst = publications.some((paper) => paper.authors?.includes('†'));
+const corresponding = publications.some((paper) => paper.authors?.includes('*'));
 const profiles = site.links.filter((link) =>
   ['Google Scholar', 'ORCID'].includes(link.label),
 );
@@ -104,7 +105,7 @@ const profiles = site.links.filter((link) =>
                       ) : (
                         paper.link && (
                           <>
-                            . <a href={paper.link}>Link</a>
+                            . <a href={paper.link}>Read the paper</a>
                           </>
                         )
                       )}
@@ -141,10 +142,11 @@ const profiles = site.links.filter((link) =>
           ))}
         </div>
 
-        {sharedFirst && (
-          <p class="mt-10 border-t border-rule pt-4 text-sm text-muted">
-            † These authors contributed equally.
-          </p>
+        {(sharedFirst || corresponding) && (
+          <div class="mt-10 space-y-1 border-t border-rule pt-4 text-sm text-muted">
+            {sharedFirst && <p>† These authors contributed equally.</p>}
+            {corresponding && <p>* Corresponding author.</p>}
+          </div>
         )}
       </section>
     ) : (
